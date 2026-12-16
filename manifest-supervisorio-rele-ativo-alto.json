@@ -1,6 +1,6 @@
 {
   "name": "SENS M79 · 4 relés",
-  "version": "CATÁLOGO2.18 · Supervisório · ativo alto · HTTPS coordenado R4",
+  "version": "CATÁLOGO2.18 · Supervisório · ativo alto · HTTPS coordenado R4 · Web R04 · BUFFER-R03 · LCD2004A",
   "new_install_prompt_erase": true,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,19 +8,19 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware-2.18/firmware.ino.bootloader.bin",
+          "path": "firmware-2.18/firmware.ino.bootloader.bin?v=r04-lcd2004a",
           "offset": 4096
         },
         {
-          "path": "firmware-2.18/firmware.ino.partitions.bin",
+          "path": "firmware-2.18/firmware.ino.partitions.bin?v=r04-lcd2004a",
           "offset": 32768
         },
         {
-          "path": "firmware-2.18/boot_app0.bin",
+          "path": "firmware-2.18/boot_app0.bin?v=r04-lcd2004a",
           "offset": 57344
         },
         {
-          "path": "firmware-rele-m79/high/firmware.ino.bin?v=https-coordenado-r4",
+          "path": "firmware-rele-m79/high/firmware.ino.bin?v=r04-lcd2004a",
           "offset": 65536
         }
       ],

@@ -2,6 +2,7 @@
 
 // Configure no perfil da placa. GPIO -1 deixa o controle sem saída física.
 constexpr int SUPERVISORIO_GPIO = 26;
+constexpr int SUPERVISORIO_PINS[] = {SUPERVISORIO_GPIO, -1, -1, -1};
 constexpr bool SUPERVISORIO_ACTIVE_HIGH = true;
 // Cadeia PEM de raízes confiáveis para script.google.com e script.googleusercontent.com.
 constexpr char SUPERVISORIO_GOOGLE_CA[] = R"PEM(-----BEGIN CERTIFICATE-----
@@ -95,10 +96,17 @@ p/SgguMh1YQdc4acLa/KNJvxn7kjNuK8YAOdgLOaVsjh4rsUecrNIdSUtUlD
 )PEM";
 
 // GPIOs de saída do ESP32 clássico, excluindo flash, UART de gravação e strapping.
-static_assert(SUPERVISORIO_GPIO == -1 || SUPERVISORIO_GPIO == 4 ||
-  (SUPERVISORIO_GPIO >= 13 && SUPERVISORIO_GPIO <= 14) ||
-  (SUPERVISORIO_GPIO >= 16 && SUPERVISORIO_GPIO <= 19) ||
-  (SUPERVISORIO_GPIO >= 21 && SUPERVISORIO_GPIO <= 23) ||
-  (SUPERVISORIO_GPIO >= 25 && SUPERVISORIO_GPIO <= 27) ||
-  (SUPERVISORIO_GPIO >= 32 && SUPERVISORIO_GPIO <= 33),
-  "Selecione um GPIO de saida disponivel no perfil da placa");
+constexpr bool supervisorioPinValido(int pin) {
+  return pin==-1 || pin==4 || (pin>=13&&pin<=14) || (pin>=16&&pin<=19) ||
+    (pin>=21&&pin<=23) || (pin>=25&&pin<=27) || (pin>=32&&pin<=33);
+}
+constexpr bool supervisorioPinosDistintos(int a,int b) {return a<0||b<0||a!=b;}
+static_assert(supervisorioPinValido(SUPERVISORIO_PINS[0]) &&
+  supervisorioPinValido(SUPERVISORIO_PINS[1]) && supervisorioPinValido(SUPERVISORIO_PINS[2]) &&
+  supervisorioPinValido(SUPERVISORIO_PINS[3]), "Selecione GPIOs de saida do ESP32 classico");
+static_assert(supervisorioPinosDistintos(SUPERVISORIO_PINS[0],SUPERVISORIO_PINS[1]) &&
+  supervisorioPinosDistintos(SUPERVISORIO_PINS[0],SUPERVISORIO_PINS[2]) &&
+  supervisorioPinosDistintos(SUPERVISORIO_PINS[0],SUPERVISORIO_PINS[3]) &&
+  supervisorioPinosDistintos(SUPERVISORIO_PINS[1],SUPERVISORIO_PINS[2]) &&
+  supervisorioPinosDistintos(SUPERVISORIO_PINS[1],SUPERVISORIO_PINS[3]) &&
+  supervisorioPinosDistintos(SUPERVISORIO_PINS[2],SUPERVISORIO_PINS[3]), "Cada saida precisa de um GPIO");
