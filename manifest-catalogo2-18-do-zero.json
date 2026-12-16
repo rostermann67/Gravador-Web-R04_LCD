@@ -8,7 +8,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware-normal-m79/firmware.ino.merged.bin?v=r04-lcd2004a",
+          "path": "firmware-normal-m79/firmware.ino.merged.bin?v=r04-lcd-linhas2",
           "offset": 0
         }
       ],

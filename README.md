@@ -9,3 +9,9 @@ Catálogo 2.18 com BUFFER-R03 e LCD 20 × 4 via PCF8574T. Todos os perfis inclue
 Com a placa desligada, confira a orientação do pino 1 e a pinagem do adaptador. Para conjuntos de 5 V, use conversor bidirecional I²C de 3,3 V para 5 V e terra comum. Confira SDA e SCL gravados (padrão GPIO21 e GPIO22) e o endereço livre entre 0x20 e 0x27. O endereço inicial é 0x27. Evite 0x23 com BH1750.
 
 A versão anterior está na branch backup/pre-lcd2004a. A validação incluiu compilação, testes simulados e inspeção de arquivos. Falta a validação em equipamento físico.
+
+## Seleção de linhas
+
+O painel LCD fica logo abaixo do catálogo. As opções acompanham as medições habilitadas. O painel sugere até quatro linhas até a primeira edição. Desmarcar um sensor remove suas linhas do formulário. Para aplicar a mudança à placa, salve o LCD por USB novamente. Se retirar todas as linhas, use Desativar por USB.
+
+A prévia usa números de exemplo. O firmware atualizado mostra `Temp DHT22 25.4 °C` e `UR DHT22 68.2 %`. O símbolo de grau usa o código 0xDF do HD44780 A00 e pode variar conforme a ROM do display. As oito posições do modo DS18B20 AUTO são possíveis sondas, sem detecção pelo navegador. pH, solo e turbidez exigem calibração para exibir valores convertidos. A tensão está disponível mesmo sem calibração.

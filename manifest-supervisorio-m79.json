@@ -8,7 +8,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware-supervisorio-m79/firmware.ino.bin?v=r04-lcd2004a",
+          "path": "firmware-supervisorio-m79/firmware.ino.bin?v=r04-lcd-linhas2",
           "offset": 65536
         }
       ],
