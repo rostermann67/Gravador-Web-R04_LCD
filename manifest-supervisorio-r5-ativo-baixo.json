@@ -8,19 +8,19 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware-2.18/firmware.ino.bootloader.bin?v=r04-lcd-linhas2",
+          "path": "firmware-2.18/firmware.ino.bootloader.bin?v=r04-lcd-formato",
           "offset": 4096
         },
         {
-          "path": "firmware-2.18/firmware.ino.partitions.bin?v=r04-lcd-linhas2",
+          "path": "firmware-2.18/firmware.ino.partitions.bin?v=r04-lcd-formato",
           "offset": 32768
         },
         {
-          "path": "firmware-2.18/boot_app0.bin?v=r04-lcd-linhas2",
+          "path": "firmware-2.18/boot_app0.bin?v=r04-lcd-formato",
           "offset": 57344
         },
         {
-          "path": "firmware-supervisorio-r5/low/firmware.ino.bin?v=r04-lcd-linhas2",
+          "path": "firmware-supervisorio-r5/low/firmware.ino.bin?v=r04-lcd-formato",
           "offset": 65536
         }
       ],
