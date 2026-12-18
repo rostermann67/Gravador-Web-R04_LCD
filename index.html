@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web R04 · LCD 2004A</title>
+<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web RV05 · LCD 2004A</title>
 <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 <style>
 :root{font-family:Arial,sans-serif;color:#152019;background:#f4f6f5}
@@ -82,7 +82,7 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </style>
 </head>
 <body>
-<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web R04 · LCD 2004A I²C<br>BUFFER-R03 · Supervisório M79, R5 e R4</div></header>
+<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web RV05 · LCD 2004A I²C<br>BUFFER-R03 · Supervisório M79, R5 e R4</div></header>
 <main>
 <section class="card" id="preconfigCard">
 <div class="step">ETAPA 1 — CONFIGURAÇÃO DO EQUIPAMENTO</div><h2>Configure o SENS antes de instalar</h2>
@@ -145,17 +145,7 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </details>
 </details>
 
-<details class="config-group" id="lcdPanel"><summary>Recurso • Display LCD 2004A (20 × 4) • I²C</summary>
-<p>PCF8574T • SDA/SCL <span data-pin-list="isda,iscl"></span>. Use conversor de nível bidirecional para barramento de 5 V. Confira os pinos salvos e o endereço antes de ativar.</p>
-<p class="smallnote">Após concluir a Etapa 3, volte aqui e salve o LCD por USB. A gravação do LCD é separada da configuração dos sensores. A abertura da porta pode reiniciar o ESP32.</p><div class="config-grid"><label>Endereço <select id="lcdAddr"></select></label>
-<label>Segundos por página <input id="lcdSec" type="number" min="2" max="60" value="5"></label></div>
-<p>Deixe os campos vazios para manter o padrão. A unidade altera apenas o texto, sem converter o valor. O LCD mostra o texto sem acentos. Se a leitura crescer, o nome será abreviado para caber. Cada página tem quatro linhas. A prévia usa valores de exemplo. Em AUTO, escolha as posições DS18B20 que têm sondas conectadas.</p><p id="lcdEmpty" class="smallnote"></p>
-<div id="lcdRows"></div>
-<div class="actions"><button type="button" id="lcdAdd">Adicionar linha</button>
-<button type="button" id="lcdSave">Salvar LCD por USB</button>
-<button type="button" id="lcdOff">Desativar por USB</button></div>
-<p class="smallnote" id="lcdMsg" role="status">Atualize o firmware para usar os novos rótulos e canais de água e solo. O painel não lê a configuração do LCD salva na placa.</p>
-</details>
+<p class="smallnote">Usa display LCD? Configure as linhas na <a href="#etapa-lcd">Etapa 4</a>, depois de gravar os sensores.</p>
 <details id="rtcWiring" class="config-group" open><summary>Relógio e operação sem internet</summary>
 <label class="checkitem rtc-option"><input type="checkbox" id="rtcEnabled"> <b>Usar RTC com bateria — DS3231 (opcional)</b></label>
 <p class="smallnote">Preserva a hora UTC ao desligar e ligar sem rede. O NTP tem prioridade e ajusta o RTC automaticamente. Sem módulo, deixe desmarcado.</p>
@@ -269,8 +259,25 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 <div id="cfgstatus" class="status">Aguardando instalação e conexão com o ESP32.</div>
 </section>
 
+<section class="card" id="etapa-lcd">
+<div class="step">ETAPA 4 — CONFIGURAR LCD (OPCIONAL)</div>
+<h2>Display LCD 2004A</h2>
+<p class="note">Conclua a Etapa 3 antes de salvar o LCD. Se o equipamento não usa LCD, siga direto para a <a href="#wifiCard">Etapa 5 — Wi‑Fi</a>.</p>
+<details class="config-group" id="lcdPanel" open><summary>Recurso • Display LCD 2004A (20 × 4) • I²C</summary>
+<p>PCF8574T • SDA/SCL <span data-pin-list="isda,iscl"></span>. Use conversor de nível bidirecional para barramento de 5 V. Confira os pinos salvos e o endereço antes de ativar.</p>
+<p class="smallnote">Feche o monitor serial, ajuste as linhas e clique em <strong>Salvar LCD por USB</strong>. A gravação do LCD é separada da configuração dos sensores. A abertura da porta pode reiniciar o ESP32.</p><div class="config-grid"><label>Endereço <select id="lcdAddr"></select></label>
+<label>Segundos por página <input id="lcdSec" type="number" min="2" max="60" value="5"></label></div>
+<p>Deixe os campos vazios para manter o padrão. A unidade altera apenas o texto, sem converter o valor. O LCD mostra o texto sem acentos. Se a leitura crescer, o nome será abreviado para caber. Cada página tem quatro linhas. A prévia usa valores de exemplo. Em AUTO, escolha as posições DS18B20 que têm sondas conectadas.</p><p id="lcdEmpty" class="smallnote"></p>
+<div id="lcdRows"></div>
+<div class="actions"><button type="button" id="lcdAdd">Adicionar linha</button>
+<button type="button" id="lcdSave">Salvar LCD por USB</button>
+<button type="button" id="lcdOff">Desativar por USB</button></div>
+<p class="smallnote" id="lcdMsg" role="status">Atualize o firmware para usar os novos rótulos e canais de água e solo. O painel não lê a configuração do LCD salva na placa.</p>
+</details>
+</section>
+
 <section class="card" id="wifiCard">
-<div class="step">ETAPA 4 — REDE • ÚLTIMA ETAPA</div><h2>Configure o Wi‑Fi</h2>
+<div class="step">ETAPA 5 — REDE • ÚLTIMA ETAPA</div><h2>Configure o Wi‑Fi</h2>
 <p class="note">A configuração SENS termina completamente na Etapa 3. Para configurar a rede, clique em PREPARAR WI‑FI, selecione novamente a porta do ESP32 e então escolha uma rede detectada ou digite o SSID manualmente.</p>
 <label>Rede Wi‑Fi</label><select id="ssid"><option value="">Aguardando preparação da rede...</option></select>
 <label>SSID manual (se necessário)</label><input id="manual" placeholder="Digite apenas se a rede não aparecer acima">
@@ -291,7 +298,7 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </section>
 
 <section class="card" id="monitorCard">
-<div class="step">ETAPA 5 — MONITOR SENS</div><h2>Console serial do equipamento</h2>
+<div class="step">ETAPA 6 — MONITOR SENS</div><h2>Console serial do equipamento</h2>
 <p class="note">Conecte um ESP32 para acompanhar as leituras a 115200 bps. Apenas uma sessão pode usar a porta USB por vez.</p>
 <div class="actions">
 <button id="monitorOpen">ABRIR MONITOR</button>
@@ -1642,7 +1649,7 @@ async function startWifiStage(){
   $("wifiStart").disabled=true;
   $("connect").disabled=true;
   $("rescan").disabled=true;
-  setStatus("wstatus","Abrindo a porta serial para a Etapa 4...");
+  setStatus("wstatus","Abrindo a porta serial para a Etapa 5...");
   try{
     if(!("serial" in navigator)) throw new Error("Este navegador não oferece Web Serial. Use Chrome ou Edge no computador.");
     port=await navigator.serial.requestPort();
@@ -2123,7 +2130,7 @@ $("apply").onclick=async()=>{
 ✓ CONFIGURAÇÃO SENS GRAVADA.
 ${linked?"✓ Vínculo enviado ao ESP32. A plataforma confirma quando o equipamento se conectar.":enrollment?"Vínculo do Supervisório pendente. Confirme a URL da planilha e o firmware atual.":""}
 
-Etapa 3 concluída. Configure o Wi‑Fi na Etapa 4, se necessário, e REINICIE o ESP32 para ativar as instâncias e os GPIOs salvos. A aquisição customizada permanece suspensa até reiniciar.`,"ok");
+Etapa 3 concluída. Se usar LCD, salve as linhas por USB na Etapa 4. Configure o Wi‑Fi na Etapa 5, se necessário, e REINICIE o ESP32 para ativar as instâncias e os GPIOs salvos. A aquisição customizada permanece suspensa até reiniciar.`,"ok");
     improv=null;
     port=null;
     $("wifiStart").disabled=false;
@@ -2452,7 +2459,7 @@ renderYFInstances();renderMQInstances();renderDhtInstances();refreshYFCatalogUI(
 Array.from({length:8},(_,i)=>i).forEach(i=>$(`g${i}_if`).dispatchEvent(new Event("change")));
 installWiringHelp();
 // Rev.03K: estado visual não é persistente. Todo F5 inicia os grupos recolhidos.
-document.querySelectorAll("details").forEach(d=>{ d.open=false; });
+document.querySelectorAll("details:not(#lcdPanel)").forEach(d=>{ d.open=false; });
 {
   const names=["Temperatura DHT22","Umidade DHT22","CO₂","Temperatura BMP180","Pressão BMP180","Temperatura BME280","Umidade BME280","Pressão BME280","Temperatura BME680","Umidade BME680","Pressão BME680","Gás BME680","Temperatura BMP388","Pressão BMP388","BH1750","TSL2561","Termopar K","Latitude","Longitude","Altitude GPS","Velocidade","Proximidade APDS","Altitude BMP180","Altitude BMP388"];
   const controls=["dht22","dht22","t6613","bmp180","bmp180","bme280","bme280","bme280","bme680","bme680","bme680","bme680","bmp388","bmp388","bh1750","tsl2561","thermok","gps","gps","gps","gps","apds","bmp180","bmp388"];
