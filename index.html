@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web RV05 · LCD 2004A</title>
+<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web RV06 · LCD 2004A I²C BUFFER-R03 · Supervisório</title>
 <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 <style>
 :root{font-family:Arial,sans-serif;color:#152019;background:#f4f6f5}
@@ -82,7 +82,7 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </style>
 </head>
 <body>
-<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web RV05 · LCD 2004A I²C<br>BUFFER-R03 · Supervisório M79, R5 e R4</div></header>
+<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web RV06 · LCD 2004A I²C BUFFER-R03 · Supervisório</div></header>
 <main>
 <section class="card" id="preconfigCard">
 <div class="step">ETAPA 1 — CONFIGURAÇÃO DO EQUIPAMENTO</div><h2>Configure o SENS antes de instalar</h2>
@@ -239,10 +239,6 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </details>
 <esp-web-install-button manifest="manifest-supervisorio-m79-recuperar.json?v=r04-lcd-formato"><button slot="activate">RECUPERAR BOOT</button></esp-web-install-button>
 <p class="smallnote">Para recuperar de “invalid header”, use Recuperar boot e deixe “Erase device” desmarcado.</p>
-<details class="config-group"><summary>Diagnóstico sem Supervisório</summary>
-<p class="smallnote">Para diagnosticar sensores, mantenha a carga desconectada e deixe “Erase device” desmarcado. Esta opção instala o firmware de diagnóstico com LCD e sem Supervisório, preservando a configuração da placa.</p>
-<esp-web-install-button manifest="manifest-catalogo2-18-diagnostico.json?v=r04-lcd-formato"><button slot="activate">GRAVAR DIAGNÓSTICO</button></esp-web-install-button>
-</details>
 </details>
 <div style="margin-top:8px;font-size:.88rem;line-height:1.35">
   <strong>ATUALIZAR — PRESERVAR DADOS:</strong> mantém NVS/identidade do equipamento
