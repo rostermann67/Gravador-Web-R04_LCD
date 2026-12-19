@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web RV07.1 · LCD 2004A e 1602 I²C BUFFER-R03 · Supervisório</title>
+<title>SENS Installer NEXT — CATÁLOGO2.18 · Gravador Web RV07.2 · LCD 2004A e 1602 I²C BUFFER-R03 · Supervisório</title>
 <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 <style>
 :root{font-family:Arial,sans-serif;color:#152019;background:#f4f6f5}
@@ -82,7 +82,7 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 </style>
 </head>
 <body>
-<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web RV07.1 · LCD 2004A e 1602 I²C BUFFER-R03 · Supervisório</div></header>
+<header><h1>SENS INSTALLER NEXT</h1><div>Instalação e configuração de equipamentos SENS</div><div style="margin-top:7px;font-size:.9rem;opacity:.9">CATÁLOGO2.18 · Gravador Web RV07.2 · LCD 2004A e 1602 I²C BUFFER-R03 · Supervisório</div></header>
 <main>
 <section class="card" id="preconfigCard">
 <div class="step">ETAPA 1 — CONFIGURAÇÃO DO EQUIPAMENTO</div><h2>Configure o SENS antes de instalar</h2>
@@ -217,8 +217,8 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 <div class="step">ETAPA 2 — INSTALAÇÃO</div><h2>Instale o SENS</h2>
 <p class="note">O Wi‑Fi automático do ESP Web Tools está desativado nesta versão. Terminada a instalação, use a Etapa 3: ela grava automaticamente o Nome + Serial já salvos e, na mesma conexão USB, segue para a rede.</p>
 <div class="actions">
-<esp-web-install-button manifest="manifest-catalogo2-18-do-zero.json?v=rv071-lcd"><button slot="activate">INSTALAR SENS DO ZERO</button></esp-web-install-button>
-<esp-web-install-button manifest="manifest-catalogo2-18-preservar.json?v=rv071-lcd"><button slot="activate">ATUALIZAR — PRESERVAR DADOS</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-catalogo2-18-do-zero.json?v=rv072-lcd"><button slot="activate">INSTALAR SENS DO ZERO</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-catalogo2-18-preservar.json?v=rv072-lcd"><button slot="activate">ATUALIZAR — PRESERVAR DADOS</button></esp-web-install-button>
 <details class="config-group">
 <summary>Supervisório M79 · ESP32 clássico</summary>
 <p class="smallnote">O firmware de instalação já inclui o Supervisório. Para vincular automaticamente uma placa, abra o Gravador pelo menu SENS → Supervisório → Abrir Gravador vinculado, na planilha.</p>
@@ -227,17 +227,17 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 <summary>Firmware para 4 relés · R5 e R4 · ativo alto ou baixo</summary>
 <p class="smallnote"><b>R5 · Supervisório independente</b> — publique o receptor R01.6 ou posterior antes de gravar. As quatro saídas enviam o estado no mesmo lote.</p>
 <div class="actions">
-<esp-web-install-button manifest="manifest-supervisorio-r5-ativo-alto.json?v=rv071-lcd"><button slot="activate">GRAVAR R5 · 4 RELÉS · ATIVO ALTO</button></esp-web-install-button>
-<esp-web-install-button manifest="manifest-supervisorio-r5-ativo-baixo.json?v=rv071-lcd"><button slot="activate">GRAVAR R5 · 4 RELÉS · ATIVO BAIXO</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-supervisorio-r5-ativo-alto.json?v=rv072-lcd"><button slot="activate">GRAVAR R5 · 4 RELÉS · ATIVO ALTO</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-supervisorio-r5-ativo-baixo.json?v=rv072-lcd"><button slot="activate">GRAVAR R5 · 4 RELÉS · ATIVO BAIXO</button></esp-web-install-button>
 </div>
 <p class="smallnote"><b>R4 · Informes individuais</b></p>
 <p class="smallnote">Saídas 1–4: GPIO26, GPIO25, GPIO27 e GPIO14. Selecione a polaridade da placa de relés. Na atualização de um ESP32 já configurado, deixe “Erase device” desmarcado. Faça o primeiro teste com a carga final desconectada.</p>
 <div class="actions">
-<esp-web-install-button manifest="manifest-supervisorio-rele-ativo-alto.json?v=rv071-lcd"><button slot="activate">GRAVAR R4 · 4 RELÉS · ATIVO ALTO</button></esp-web-install-button>
-<esp-web-install-button manifest="manifest-supervisorio-rele-ativo-baixo.json?v=rv071-lcd"><button slot="activate">GRAVAR R4 · 4 RELÉS · ATIVO BAIXO</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-supervisorio-rele-ativo-alto.json?v=rv072-lcd"><button slot="activate">GRAVAR R4 · 4 RELÉS · ATIVO ALTO</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-supervisorio-rele-ativo-baixo.json?v=rv072-lcd"><button slot="activate">GRAVAR R4 · 4 RELÉS · ATIVO BAIXO</button></esp-web-install-button>
 </div>
 </details>
-<esp-web-install-button manifest="manifest-supervisorio-m79-recuperar.json?v=rv071-lcd"><button slot="activate">RECUPERAR BOOT</button></esp-web-install-button>
+<esp-web-install-button manifest="manifest-supervisorio-m79-recuperar.json?v=rv072-lcd"><button slot="activate">RECUPERAR BOOT</button></esp-web-install-button>
 <p class="smallnote">Para recuperar de “invalid header”, use Recuperar boot e deixe “Erase device” desmarcado.</p>
 </details>
 <div style="margin-top:8px;font-size:.88rem;line-height:1.35">
@@ -263,8 +263,8 @@ details.config-group>summary{font-weight:800;color:#176b3a;cursor:pointer}
 <p>PCF8574T • SDA/SCL <span data-pin-list="isda,iscl"></span>. Use conversor de nível bidirecional para barramento de 5 V. Confira os pinos salvos e o endereço antes de ativar.</p>
 <p class="smallnote">Feche o monitor serial, ajuste as linhas e clique em <strong>Salvar LCD por USB</strong>. A gravação do LCD é separada da configuração dos sensores. A abertura da porta pode reiniciar o ESP32.</p><div class="config-grid"><label>Modelo do LCD <select id="lcdModel"><option value="20">2004A · 20 × 4</option><option value="16">1602 · 16 × 2</option></select></label><label>Endereço <select id="lcdAddr"></select></label>
 <label>Segundos por página <input id="lcdSec" type="number" min="2" max="60" value="5"></label></div>
-<p>Deixe os campos vazios para manter o padrão. A unidade altera apenas o texto, sem converter o valor. O LCD mostra o texto sem acentos. Se a leitura crescer, o nome será abreviado para caber. Cada página mostra duas ou quatro linhas conforme o modelo. Para 16 × 2, grave o firmware RV07.1 antes de salvar. A prévia usa valores de exemplo. Em AUTO, escolha as posições DS18B20 que têm sondas conectadas.</p><p id="lcdEmpty" class="smallnote"></p>
-<p class="smallnote"><strong>Rolagem opcional por linha · RV07.1</strong> — Até 60 caracteres no nome. Valor e unidade ficam à direita. A página espera a leitura do nome mais longo. Para usar, atualize o firmware do mesmo perfil preservando os dados e depois salve o LCD por USB.</p>
+<p>Deixe os campos vazios para manter o padrão. A unidade altera apenas o texto, sem converter o valor. O LCD mostra o texto sem acentos. Se a leitura crescer, o nome será abreviado para caber. Cada página mostra duas ou quatro linhas conforme o modelo. Para 16 × 2, grave o firmware RV07.2 antes de salvar. A prévia usa valores de exemplo. Em AUTO, escolha as posições DS18B20 que têm sondas conectadas.</p><p id="lcdEmpty" class="smallnote"></p>
+<p class="smallnote"><strong>Rolagem opcional por linha · RV07.2</strong> — Até 60 caracteres no nome. Valor e unidade ficam à direita. A página espera a leitura do nome mais longo. Para usar, atualize o firmware do mesmo perfil preservando os dados e depois salve o LCD por USB.</p>
 <div id="lcdRows"></div>
 <div class="actions"><button type="button" id="lcdAdd">Adicionar linha</button>
 <button type="button" id="lcdSave">Salvar LCD por USB</button>
@@ -2514,7 +2514,7 @@ document.querySelectorAll("details:not(#lcdPanel)").forEach(d=>{ d.open=false; }
     const [,defName,number,defUnit=""]=parts||["","G"+(Number(row.id)-31),"12.34",""];
     const label=lcdText(row.name)||defName,unit=lcdText(row.unit)||defUnit;
     const value=row.precision===""?number:Number(number).toFixed(Number(row.precision));
-    const tail=value+(unit?" "+unit:"");
+    const tail=value+unit;
     const size=label.length+1+tail.length;
     const bad=/[^ -}°]|[|]/.test(label+unit);
     clearTimeout(timers.get(preview));
@@ -2629,13 +2629,13 @@ document.querySelectorAll("details:not(#lcdPanel)").forEach(d=>{ d.open=false; }
       if(off||(columns()===20&&!selected.some(row=>Number(row.speed)||row.name||row.unit||row.precision!=="")))result=await command(payload);
       else{
         result=await command((columns()===16?"D":"B")+payload);
-        if(result!=="LCD|READY")throw Error("Confira o firmware RV07.1 do LCD, o endereço e os pinos I²C.");
+        if(result!=="LCD|READY")throw Error("Confira o firmware RV07.2 do LCD, o endereço e os pinos I²C.");
         for(const [i,row] of selected.entries()){
           const digits=row.precision===""?0:Number(row.precision)+1;
           msg.textContent="Enviando linha "+(i+1)+" de "+selected.length+"…";
           const prefix=Number(row.speed)?"S"+pair(i)+digits+row.speed+pair(row.pause):"R"+pair(i)+digits;
           const ack=await command(prefix+"|"+encode(row.name)+"|"+encode(row.unit));
-          if(ack!=="LCD|ROW"&&Number(row.speed))throw Error("Rolagem recusada. Confira o firmware RV07.1 e a linha "+(i+1)+".");
+          if(ack!=="LCD|ROW"&&Number(row.speed))throw Error("Rolagem recusada. Confira o firmware RV07.2 e a linha "+(i+1)+".");
           if(ack!=="LCD|ROW")throw Error("Falha ao enviar a linha "+(i+1)+". Configuração anterior mantida.");
         }
         result=await command("C");
