@@ -1,6 +1,6 @@
 {
   "name": "SENS Platform",
-  "version": "SENS NEXT CATÁLOGO2.18 · M79 · Web RV07 · BUFFER-R03 · LCD2004A · Rolagem",
+  "version": "SENS NEXT CATÁLOGO2.18 · M79 · Web RV07.1 · BUFFER-R03 · LCD2004A e LCD1602 · Rolagem",
   "new_install_prompt_erase": true,
   "new_install_improv_wait_time": 0,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP32",
       "parts": [
         {
-          "path": "firmware-normal-m79/firmware.ino.bin?v=rv07-lcd",
+          "path": "firmware-normal-m79/firmware.ino.bin?v=rv071-lcd",
           "offset": 65536
         }
       ],
